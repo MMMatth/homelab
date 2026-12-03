@@ -1,0 +1,103 @@
+<mxfile host="Electron">
+  <diagram name="Reseaux" id="reseaux-homelab">
+    <mxGraphModel dx="903" dy="742" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wan" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;fillColor=#dae8fc;strokeColor=#6c8ebf;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 22px;&quot;&gt;WAN&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="520" x="125" y="172" as="geometry" />
+        </mxCell>
+        <mxCell id="switch" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Netgear switch" vertex="1">
+          <mxGeometry height="60" width="370" x="200" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="hp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;verticalAlign=top;fontSize=14;spacingTop=6;fillColor=none;" value="HP Pro Mini - Proxmox (VNets)" vertex="1">
+          <mxGeometry height="160" width="520" x="125" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="v0" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Infrastructure" vertex="1">
+          <mxGeometry height="40" width="115" x="137" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Stockage" vertex="1">
+          <mxGeometry height="40" width="115" x="264" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Médias" vertex="1">
+          <mxGeometry height="40" width="115" x="391" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Photos" vertex="1">
+          <mxGeometry height="40" width="115" x="518" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Production" vertex="1">
+          <mxGeometry height="40" width="115" x="137" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Développement" vertex="1">
+          <mxGeometry height="40" width="115" x="264" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Observabilité" vertex="1">
+          <mxGeometry height="40" width="115" x="391" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="wan" style="rounded=0;html=1;endArrow=none;strokeWidth=4;" target="switch" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="282" as="sourcePoint" />
+            <mxPoint x="385" y="322" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="switch" style="rounded=0;html=1;endArrow=none;strokeWidth=4;" target="hp" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="385" y="382" as="sourcePoint" />
+            <mxPoint x="385" y="422" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Raspberry Pi 4B" vertex="1">
+          <mxGeometry height="60" width="185" x="645" y="322" as="geometry" />
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-2" edge="1" parent="1" source="switch" style="rounded=0;html=1;endArrow=none;strokeWidth=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="_mRtH6b7-kOPv2cNo_69-1" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="392" as="sourcePoint" />
+            <mxPoint x="380" y="432" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="NAS offsite" vertex="1">
+          <mxGeometry height="60" width="150" x="770" y="197" as="geometry" />
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-4" edge="1" parent="1" style="rounded=0;html=1;endArrow=none;strokeWidth=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="_mRtH6b7-kOPv2cNo_69-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="645" y="227" as="sourcePoint" />
+            <mxPoint x="720" y="227" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-5" connectable="0" parent="_mRtH6b7-kOPv2cNo_69-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;VPN&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.0248" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Utilisateurs externes" vertex="1">
+          <mxGeometry height="60" width="223" x="144" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontSize=13;roundedPerimeter=1;" value="Administration" vertex="1">
+          <mxGeometry height="60" width="223" x="403" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-8" edge="1" parent="1" source="_mRtH6b7-kOPv2cNo_69-6" style="rounded=0;html=1;endArrow=none;strokeWidth=4;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wan" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="252" y="120" as="sourcePoint" />
+            <mxPoint x="250.42268041237173" y="172" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-10" connectable="0" parent="_mRtH6b7-kOPv2cNo_69-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;Cloudflare Tunnel&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.204" y="4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-9" edge="1" parent="1" source="_mRtH6b7-kOPv2cNo_69-7" style="rounded=0;html=1;endArrow=none;strokeWidth=4;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wan" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="150" as="sourcePoint" />
+            <mxPoint x="250" y="202" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_mRtH6b7-kOPv2cNo_69-11" connectable="0" parent="_mRtH6b7-kOPv2cNo_69-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;VPN (admin)&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0403" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
