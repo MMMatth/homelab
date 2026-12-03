@@ -1,17 +1,15 @@
-# My homelab
+# Mon homelab
 
-## My setup
+## Mon installation
 
-I have several devices in my homelab.
+J'ai plusieurs appareils dans mon homelab.
 
-- **HP Pro Mini 400 G9**: the main machine. It runs my Proxmox Virtual Environment and handles most of my compute. I chose it because of its Intel Core i5-13500T, a modern architecture with support for AV1 encoding.
-- **Raspberry Pi 4B**: the Pi runs Home Assistant OS along with Uptime Kuma. It drives all my home automation and monitors uptime to alert me whenever something goes down.
-- **Netgear switch**: a managed switch for the devices in my rack.
+- **HP Pro Mini 400 G9** : la machine principale. Elle fait tourner mon Proxmox Virtual Environment et assure l'essentiel de ma puissance de calcul. Je l'ai choisie pour son Intel Core i5-13500T, une architecture récente qui prend en charge l'encodage AV1. Plus de détails : hp node
+- **Raspberry Pi 4B** : le Pi fait tourner Home Assistant OS ainsi qu'Uptime Kuma. Il pilote toute ma domotique et surveille la disponibilité des services pour m'alerter dès que quelque chose tombe.
+- **Switch Netgear** : un switch manageable pour les appareils de ma baie.
 
-All these devices are mounted in a 3D-printed 10-inch rack. I modelled and printed each unit myself in PETG.
-## Schema architecture
+Tous ces appareils sont montés dans un rack 10 pouces imprimée en 3D. J'ai modélisé et imprimé chaque élément moi-même en PETG.
 
+## Schéma d'architecture
 
 ![](docs/diagram/svg/architecture.drawio.svg)
-
-
