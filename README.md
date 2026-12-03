@@ -1,3 +1,4 @@
 # My homelab
 
-[firewall](firewall.md)
+
+[firewall](docs/firewall.md)
