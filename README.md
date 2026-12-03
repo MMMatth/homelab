@@ -14,3 +14,4 @@ All these devices are mounted in a 3D-printed 10-inch rack. I modelled and print
 
 ![](docs/diagram/svg/architecture.drawio.svg)
 
+
